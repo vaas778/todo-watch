@@ -1,0 +1,10 @@
+﻿{
+  "app": {
+    "globalData": {},
+    "pages": [
+      "pages/index",
+      "pages/add",
+      "pages/reminder"
+    ]
+  }
+}
